@@ -1,0 +1,5 @@
+label,variable,test,p
+0,age,Welch ANOVA,0.9996733541460837
+0,sex,Pearson chi-square,0.9933359182057845
+1,age,Welch ANOVA,0.9999844268122957
+1,sex,Pearson chi-square,0.9983335888593876

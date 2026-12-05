@@ -1,0 +1,8 @@
+regime,model,subset,fold,trial,chosen,seed,lr,best_epoch,epochs_run,val_ba,val_auroc
+final_block,xlsr53,full,2,2,False,42,3e-05,20,20,0.8530092592592593,0.8690200617283951
+final_block,xlsr53,full,5,2,False,42,3e-05,20,20,0.8055555555555556,0.8647762345679012
+scratch,cnn_logmel,matched,5,2,False,42,0.001,20,20,0.963527851458886,0.9920424403183025
+scratch,swishnet,matched,3,1,True,42,0.0003,20,20,0.9141705069124424,0.9585253456221197
+final_block,wav2vec2_base,full,2,0,False,42,3e-06,20,20,0.8275462962962963,0.8948688271604939
+scratch,mobilenet_large_mfcc,matched,2,0,False,42,0.0001,20,20,0.865934065934066,0.8747252747252747
+scratch,mobilenet_large_mfcc,full,3,2,True,43,0.001,20,20,0.8309178743961352,0.8685587761674718

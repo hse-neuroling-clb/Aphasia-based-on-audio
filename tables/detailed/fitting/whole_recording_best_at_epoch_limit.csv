@@ -1,0 +1,2 @@
+regime,model,subset,fold,trial,chosen,seed,lr,best_epoch,epochs_run,val_ba,val_auroc
+scratch,swishnet_recording_logmel,matched,3,1,True,42,0.0003,20,20,0.8064516129032258,0.896889400921659

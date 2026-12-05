@@ -1,0 +1,27 @@
+participant_id,age,sex,aphasia,stimulus
+DYS-001,55,male,no,Bike
+DYS-002,60,male,no,Bike
+DYS-003,69,male,no,Bike
+DYS-004,68,female,no,Robbery
+DYS-005,52,female,no,Bike
+DYS-006,57,male,no,Bike
+DYS-007,64,male,no,Bike
+DYS-008,62,female,no,Robbery
+DYS-009,69,male,no,Bike
+DYS-010,68,female,no,Bike
+DYS-011,56,male,no,Bike
+DYS-012,47,female,no,Bike
+DYS-013,58,male,no,Bike
+DYS-014,71,male,no,Bike
+DYS-015,60,female,no,Bike
+DYS-016,67,male,no,Bike
+DYS-017,54,male,no,Bike | Robbery
+DYS-018,71,female,no,Bike
+DYS-019,67,male,no,Bike
+DYS-020,78,male,no,Bike
+DYS-021,58,male,no,Bike
+DYS-022,75,male,no,Bike
+DYS-023,50,female,no,Bike
+DYS-024,71,male,no,Bike
+DYS-025,72,male,no,Bike
+DYS-026,50,male,no,Bike

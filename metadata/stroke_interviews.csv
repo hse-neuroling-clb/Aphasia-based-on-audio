@@ -1,0 +1,11 @@
+participant_id,age,sex,aphasia
+INT-001,76,female,yes
+INT-002,57,male,yes
+INT-003,69,male,yes
+INT-004,61,male,yes
+INT-005,73,male,yes
+INT-006,75,male,yes
+INT-007,50,male,yes
+INT-008,70,male,yes
+INT-009,69,female,yes
+INT-010,67,male,yes

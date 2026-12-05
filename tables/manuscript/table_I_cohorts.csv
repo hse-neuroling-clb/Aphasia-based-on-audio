@@ -1,0 +1,9 @@
+Characteristic,Full: aphasia,Full: no aphasia,Matched: aphasia,Matched: no aphasia
+"Participants, n",215,113,68,68
+"Recordings, n",540,234,174,136
+Women (%),38.6,69.9,70.6,70.6
+"Age, years",57.4 ± 10.9,49.2 ± 17.9,53.8 ± 13.0,53.7 ± 13.3
+"Missing age, n",1,16,0,0
+Recordings per participant,2.51 ± 1.59,2.07 ± 0.59,2.56 ± 1.59,2.00 ± 0.00
+"Recording duration, s",82.4 ± 52.3,45.0 ± 29.4,80.6 ± 48.7,42.2 ± 20.2
+"Mean dur. per participant, s",77.9,44.2,76.3,42.2

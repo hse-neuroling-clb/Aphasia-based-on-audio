@@ -1,0 +1,4 @@
+# Fold and duration generation environment, verified with Python 3.13 on Windows.
+numpy==2.5.1
+scipy==1.18.0
+openpyxl==3.1.5

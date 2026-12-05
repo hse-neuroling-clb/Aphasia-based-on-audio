@@ -1,0 +1,329 @@
+participant_id,age,sex,aphasia,stimulus
+MAIN-001,58,male,yes,Bike | Robbery
+MAIN-002,46,male,no,Bike | Robbery
+MAIN-003,20,female,no,Bike | Robbery
+MAIN-004,34,male,yes,Bike
+MAIN-005,38,female,no,Bike | Robbery
+MAIN-006,,female,no,Bike | Robbery
+MAIN-007,66,female,no,Bike | Robbery
+MAIN-008,56,male,yes,Robbery
+MAIN-009,58,female,yes,Bike | Robbery
+MAIN-010,54,female,no,Bike | Robbery
+MAIN-011,64,male,yes,Robbery
+MAIN-012,66,male,yes,Bike | Robbery
+MAIN-013,55,male,yes,Bike | Robbery
+MAIN-014,52,male,yes,Bike | Robbery
+MAIN-015,49,female,yes,Bike
+MAIN-016,68,male,no,Bike | Robbery
+MAIN-017,50,male,yes,Bike | Robbery
+MAIN-018,65,male,yes,Robbery
+MAIN-019,67,male,yes,Robbery
+MAIN-020,53,male,yes,Bike | Robbery
+MAIN-021,48,female,yes,Bike | Robbery
+MAIN-022,57,male,yes,Bike | Robbery
+MAIN-023,68,female,yes,Bike | Robbery
+MAIN-024,75,female,yes,Bike
+MAIN-025,68,male,yes,Bike | Robbery
+MAIN-026,58,female,yes,Bike | Robbery
+MAIN-027,61,male,yes,Bike | Robbery
+MAIN-028,46,female,yes,Bike | Robbery
+MAIN-029,66,male,no,Bike | Robbery
+MAIN-030,86,female,no,Bike | Robbery
+MAIN-031,59,male,yes,Bike | Robbery
+MAIN-032,,female,no,Bike
+MAIN-033,,male,no,Bike | Robbery
+MAIN-034,65,female,yes,Bike
+MAIN-035,70,female,no,Bike | Robbery
+MAIN-036,58,male,yes,Bike
+MAIN-037,42,male,yes,Bike
+MAIN-038,,male,yes,Bike
+MAIN-039,43,female,yes,Bike | Robbery
+MAIN-040,60,male,yes,Bike | Robbery
+MAIN-041,19,female,no,Bike | Robbery
+MAIN-042,62,male,yes,Bike | Robbery
+MAIN-043,37,female,no,Bike | Robbery
+MAIN-044,80,female,no,Bike | Robbery
+MAIN-045,80,male,yes,Bike | Robbery
+MAIN-046,39,male,no,Bike | Robbery
+MAIN-047,24,male,no,Bike | Robbery
+MAIN-048,68,female,yes,Bike
+MAIN-049,53,male,yes,Bike | Robbery
+MAIN-050,22,female,no,Bike | Robbery
+MAIN-051,57,male,yes,Bike | Robbery
+MAIN-052,56,female,no,Bike | Robbery
+MAIN-053,65,male,yes,Robbery
+MAIN-054,61,female,yes,Robbery
+MAIN-055,57,male,no,Bike | Robbery
+MAIN-056,42,female,no,Bike | Robbery
+MAIN-057,68,male,yes,Robbery
+MAIN-058,72,female,yes,Bike
+MAIN-059,53,male,no,Bike | Robbery
+MAIN-060,63,male,yes,Robbery
+MAIN-061,55,male,yes,Bike
+MAIN-062,62,female,yes,Bike
+MAIN-063,52,female,no,Bike | Robbery
+MAIN-064,69,male,yes,Bike | Robbery
+MAIN-065,22,female,no,Bike | Robbery
+MAIN-066,66,female,yes,Bike
+MAIN-067,70,female,no,Bike | Robbery
+MAIN-068,61,female,no,Bike | Robbery
+MAIN-069,66,male,yes,Bike | Robbery
+MAIN-070,34,male,no,Bike | Robbery
+MAIN-071,65,male,yes,Bike | Robbery
+MAIN-072,41,female,yes,Bike | Robbery
+MAIN-073,63,male,yes,Bike | Robbery
+MAIN-074,27,male,no,Bike | Robbery
+MAIN-075,42,female,no,Bike | Robbery
+MAIN-076,62,female,no,Bike | Robbery
+MAIN-077,56,male,yes,Robbery
+MAIN-078,67,male,no,Bike | Robbery
+MAIN-079,53,male,yes,Bike | Robbery
+MAIN-080,46,female,yes,Bike | Robbery
+MAIN-081,42,female,no,Bike | Robbery
+MAIN-082,58,female,yes,Bike | Robbery
+MAIN-083,45,male,yes,Robbery
+MAIN-084,44,female,yes,Bike
+MAIN-085,64,female,yes,Bike
+MAIN-086,34,female,no,Bike | Robbery
+MAIN-087,71,female,yes,Bike
+MAIN-088,44,female,no,Bike | Robbery
+MAIN-089,53,male,yes,Bike | Robbery
+MAIN-090,,female,no,Bike | Robbery
+MAIN-091,54,male,yes,Bike | Robbery
+MAIN-092,76,female,no,Bike | Robbery
+MAIN-093,56,male,yes,Robbery
+MAIN-094,51,male,yes,Bike | Robbery
+MAIN-095,29,male,no,Bike | Robbery
+MAIN-096,20,female,no,Bike | Robbery
+MAIN-097,62,male,yes,Robbery
+MAIN-098,76,male,yes,Bike | Robbery
+MAIN-099,55,female,yes,Bike | Robbery
+MAIN-100,52,male,yes,Bike | Robbery
+MAIN-101,64,male,yes,Bike | Robbery
+MAIN-102,70,male,yes,Bike
+MAIN-103,69,male,yes,Bike | Robbery
+MAIN-104,,female,no,Bike | Robbery
+MAIN-105,20,female,no,Bike | Robbery
+MAIN-106,61,female,yes,Bike | Robbery
+MAIN-107,44,male,yes,Robbery
+MAIN-108,56,female,yes,Bike | Robbery
+MAIN-109,47,male,yes,Bike | Robbery
+MAIN-110,56,male,yes,Bike | Robbery
+MAIN-111,61,female,yes,Bike
+MAIN-112,20,female,no,Bike | Robbery
+MAIN-113,55,male,yes,Bike | Robbery
+MAIN-114,56,male,yes,Bike | Robbery
+MAIN-115,64,male,yes,Bike | Robbery
+MAIN-116,70,female,no,Bike
+MAIN-117,66,male,yes,Bike | Robbery
+MAIN-118,33,female,no,Bike | Robbery
+MAIN-119,34,male,yes,Bike | Robbery
+MAIN-120,55,male,no,Bike | Robbery
+MAIN-121,35,male,yes,Bike | Robbery
+MAIN-122,61,male,yes,Bike | Robbery
+MAIN-123,68,male,yes,Bike
+MAIN-124,67,male,yes,Bike
+MAIN-125,60,male,yes,Bike | Robbery
+MAIN-126,52,male,yes,Bike | Robbery
+MAIN-127,45,female,yes,Bike | Robbery
+MAIN-128,65,male,no,Bike | Robbery
+MAIN-129,69,male,yes,Robbery
+MAIN-130,68,male,yes,Bike | Robbery
+MAIN-131,69,male,yes,Bike
+MAIN-132,42,male,yes,Bike
+MAIN-133,63,male,yes,Robbery
+MAIN-134,48,female,no,Bike | Robbery
+MAIN-135,65,female,yes,Bike
+MAIN-136,58,female,yes,Bike
+MAIN-137,24,female,no,Bike | Robbery
+MAIN-138,47,male,yes,Robbery
+MAIN-139,53,female,yes,Bike
+MAIN-140,65,male,yes,Bike | Robbery
+MAIN-141,59,male,no,Bike | Robbery
+MAIN-142,51,male,yes,Bike | Robbery
+MAIN-143,68,female,yes,Bike | Robbery
+MAIN-144,65,male,yes,Bike | Robbery
+MAIN-145,21,female,no,Bike | Robbery
+MAIN-146,66,female,yes,Bike | Robbery
+MAIN-147,28,male,yes,Bike | Robbery
+MAIN-148,61,male,yes,Robbery
+MAIN-149,52,male,no,Bike | Robbery
+MAIN-150,55,male,yes,Bike | Robbery
+MAIN-151,,female,no,Bike | Robbery
+MAIN-152,49,male,no,Bike | Robbery
+MAIN-153,67,female,yes,Bike | Robbery
+MAIN-154,63,male,yes,Robbery
+MAIN-155,53,female,no,Bike | Robbery
+MAIN-156,25,female,no,Bike | Robbery
+MAIN-157,68,male,yes,Bike | Robbery
+MAIN-158,58,female,yes,Robbery
+MAIN-159,66,female,yes,Bike
+MAIN-160,64,male,yes,Bike | Robbery
+MAIN-161,51,female,no,Bike | Robbery
+MAIN-162,71,male,no,Bike | Robbery
+MAIN-163,64,female,yes,Bike
+MAIN-164,47,female,no,Bike | Robbery
+MAIN-165,70,female,yes,Robbery
+MAIN-166,39,male,yes,Bike | Robbery
+MAIN-167,50,male,yes,Bike | Robbery
+MAIN-168,33,female,no,Bike | Robbery
+MAIN-169,63,male,no,Bike | Robbery
+MAIN-170,43,female,no,Bike | Robbery
+MAIN-171,48,female,yes,Bike
+MAIN-172,61,male,yes,Bike | Robbery
+MAIN-173,63,female,yes,Bike
+MAIN-174,59,male,no,Bike | Robbery
+MAIN-175,35,female,yes,Bike | Robbery
+MAIN-176,61,female,yes,Bike | Robbery
+MAIN-177,48,male,yes,Bike | Robbery
+MAIN-178,63,female,no,Bike | Robbery
+MAIN-179,69,female,no,Bike
+MAIN-180,57,female,no,Bike | Robbery
+MAIN-181,68,female,yes,Bike | Robbery
+MAIN-182,38,female,yes,Bike
+MAIN-183,53,female,yes,Bike | Robbery
+MAIN-184,55,male,yes,Bike | Robbery
+MAIN-185,20,female,no,Bike | Robbery
+MAIN-186,20,female,no,Bike | Robbery
+MAIN-187,56,female,no,Bike | Robbery
+MAIN-188,69,male,yes,Bike | Robbery
+MAIN-189,33,female,yes,Bike
+MAIN-190,67,male,yes,Bike
+MAIN-191,70,male,yes,Bike | Robbery
+MAIN-192,,female,no,Bike | Robbery
+MAIN-193,69,female,yes,Bike | Robbery
+MAIN-194,69,female,yes,Bike | Robbery
+MAIN-195,71,female,yes,Bike | Robbery
+MAIN-196,59,male,yes,Bike | Robbery
+MAIN-197,39,female,yes,Robbery
+MAIN-198,70,male,yes,Bike | Robbery
+MAIN-199,73,male,yes,Bike | Robbery
+MAIN-200,68,male,yes,Bike | Robbery
+MAIN-201,51,female,yes,Bike | Robbery
+MAIN-202,53,male,yes,Bike | Robbery
+MAIN-203,60,male,yes,Bike | Robbery
+MAIN-204,43,female,yes,Bike
+MAIN-205,,female,no,Bike | Robbery
+MAIN-206,55,female,no,Bike | Robbery
+MAIN-207,60,male,yes,Bike
+MAIN-208,45,female,yes,Bike | Robbery
+MAIN-209,59,female,no,Bike | Robbery
+MAIN-210,60,female,no,Bike | Robbery
+MAIN-211,58,male,yes,Bike | Robbery
+MAIN-212,53,male,yes,Robbery
+MAIN-213,60,male,yes,Robbery
+MAIN-214,81,male,yes,Bike
+MAIN-215,69,female,yes,Bike
+MAIN-216,70,male,yes,Bike | Robbery
+MAIN-217,67,female,no,Bike | Robbery
+MAIN-218,57,female,yes,Bike | Robbery
+MAIN-219,32,male,yes,Bike | Robbery
+MAIN-220,49,female,no,Bike | Robbery
+MAIN-221,63,female,no,Bike | Robbery
+MAIN-222,62,male,yes,Bike
+MAIN-223,61,female,yes,Bike | Robbery
+MAIN-224,38,female,no,Bike | Robbery
+MAIN-225,57,male,yes,Bike | Robbery
+MAIN-226,,female,no,Bike | Robbery
+MAIN-227,56,female,yes,Bike | Robbery
+MAIN-228,66,female,yes,Bike | Robbery
+MAIN-229,34,female,yes,Bike | Robbery
+MAIN-230,28,male,no,Bike | Robbery
+MAIN-231,56,male,no,Bike | Robbery
+MAIN-232,72,female,no,Bike | Robbery
+MAIN-233,38,male,yes,Robbery
+MAIN-234,58,male,yes,Bike | Robbery
+MAIN-235,55,male,yes,Bike
+MAIN-236,58,male,yes,Bike | Robbery
+MAIN-237,69,male,yes,Bike
+MAIN-238,31,female,yes,Bike | Robbery
+MAIN-239,54,male,yes,Bike | Robbery
+MAIN-240,45,female,yes,Bike | Robbery
+MAIN-241,69,female,yes,Bike | Robbery
+MAIN-242,51,female,yes,Bike | Robbery
+MAIN-243,52,male,yes,Bike
+MAIN-244,54,female,yes,Robbery
+MAIN-245,82,female,no,Bike | Robbery
+MAIN-246,65,female,yes,Bike | Robbery
+MAIN-247,40,male,yes,Bike | Robbery
+MAIN-248,44,male,no,Bike | Robbery
+MAIN-249,62,female,no,Bike | Robbery
+MAIN-250,54,female,no,Bike | Robbery
+MAIN-251,,female,no,Bike | Robbery
+MAIN-252,37,male,yes,Bike | Robbery
+MAIN-253,61,female,yes,Bike | Robbery
+MAIN-254,82,female,yes,Bike
+MAIN-255,57,male,yes,Bike | Robbery
+MAIN-256,55,male,yes,Bike | Robbery
+MAIN-257,53,female,yes,Bike | Robbery
+MAIN-258,63,female,yes,Bike
+MAIN-259,60,male,no,Bike | Robbery
+MAIN-260,19,male,no,Bike | Robbery
+MAIN-261,34,male,yes,Bike | Robbery
+MAIN-262,65,male,yes,Robbery
+MAIN-263,19,female,no,Bike | Robbery
+MAIN-264,,female,no,Bike | Robbery
+MAIN-265,32,female,no,Bike | Robbery
+MAIN-266,50,male,no,Bike | Robbery
+MAIN-267,39,male,yes,Bike | Robbery
+MAIN-268,48,male,yes,Bike | Robbery
+MAIN-269,49,male,yes,Bike
+MAIN-270,54,male,yes,Bike | Robbery
+MAIN-271,61,male,yes,Robbery
+MAIN-272,37,male,no,Bike | Robbery
+MAIN-273,43,male,yes,Robbery
+MAIN-274,50,female,yes,Robbery
+MAIN-275,58,female,yes,Bike | Robbery
+MAIN-276,64,female,yes,Bike
+MAIN-277,68,male,yes,Bike
+MAIN-278,,male,no,Bike | Robbery
+MAIN-279,67,female,yes,Bike | Robbery
+MAIN-280,85,female,no,Bike | Robbery
+MAIN-281,73,female,no,Bike | Robbery
+MAIN-282,76,female,yes,Bike | Robbery
+MAIN-283,54,female,no,Bike | Robbery
+MAIN-284,66,male,yes,Bike | Robbery
+MAIN-285,21,male,no,Bike | Robbery
+MAIN-286,60,female,yes,Bike | Robbery
+MAIN-287,51,female,no,Bike | Robbery
+MAIN-288,20,male,no,Bike | Robbery
+MAIN-289,35,male,no,Bike | Robbery
+MAIN-290,62,male,yes,Bike | Robbery
+MAIN-291,52,male,yes,Bike | Robbery
+MAIN-292,42,male,yes,Bike | Robbery
+MAIN-293,65,female,yes,Bike | Robbery
+MAIN-294,65,female,no,Bike | Robbery
+MAIN-295,64,female,yes,Bike | Robbery
+MAIN-296,67,female,yes,Bike | Robbery
+MAIN-297,48,female,no,Bike | Robbery
+MAIN-298,,female,no,Bike | Robbery
+MAIN-299,39,male,yes,Bike
+MAIN-300,51,female,no,Bike | Robbery
+MAIN-301,44,male,no,Bike | Robbery
+MAIN-302,53,male,yes,Bike | Robbery
+MAIN-303,,male,no,Bike
+MAIN-304,53,female,no,Bike | Robbery
+MAIN-305,47,male,yes,Bike
+MAIN-306,55,male,yes,Bike | Robbery
+MAIN-307,65,female,yes,Bike | Robbery
+MAIN-308,39,male,yes,Bike | Robbery
+MAIN-309,59,male,no,Bike | Robbery
+MAIN-310,63,female,yes,Robbery
+MAIN-311,54,male,yes,Bike | Robbery
+MAIN-312,52,male,yes,Bike | Robbery
+MAIN-313,67,female,no,Bike | Robbery
+MAIN-314,70,female,no,Bike | Robbery
+MAIN-315,69,male,yes,Bike
+MAIN-316,45,female,yes,Bike | Robbery
+MAIN-317,62,male,yes,Bike
+MAIN-318,44,male,yes,Bike | Robbery
+MAIN-319,63,female,yes,Robbery
+MAIN-320,49,female,yes,Bike | Robbery
+MAIN-321,,female,no,Bike | Robbery
+MAIN-322,25,female,yes,Bike | Robbery
+MAIN-323,,female,no,Bike | Robbery
+MAIN-324,59,female,no,Bike | Robbery
+MAIN-325,63,female,yes,Robbery
+MAIN-326,66,female,yes,Robbery
+MAIN-327,65,male,yes,Bike
+MAIN-328,80,male,yes,Bike

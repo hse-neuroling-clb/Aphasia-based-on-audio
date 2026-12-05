@@ -1,0 +1,380 @@
+{
+  "scratch": {
+    "mobilenet_large_logmel": {
+      "model": "mobilenet_large_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "mfcc_logmel",
+      "chunk_seconds": 10,
+      "frames": 313,
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "mobilenet_large_mfcc": {
+      "model": "mobilenet_large_mfcc",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "mfcc",
+      "chunk_seconds": 10,
+      "frames": 313,
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "cnn_logmel": {
+      "model": "cnn_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "mfcc_logmel",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "chunk",
+      "chunk_seconds": 10,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 1
+    },
+    "cnn_mfcc": {
+      "model": "cnn_mfcc",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "mfcc",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "chunk",
+      "chunk_seconds": 10,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 1
+    },
+    "swishnet": {
+      "model": "swishnet",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "frontend": "mfcc",
+      "gradient_accumulation": 1
+    },
+    "swishnet_logmel": {
+      "model": "swishnet_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "mfcc_logmel",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "chunk",
+      "chunk_seconds": 10,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 1
+    },
+    "mobilenet_large_recording_logmel": {
+      "model": "mobilenet_large_recording_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 1,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "recording_logmel",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "recording",
+      "microbatch_size": 1,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 16,
+      "effective_batch_size": 16
+    },
+    "cnn_recording_logmel": {
+      "model": "cnn_recording_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 1,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "recording_logmel",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "recording",
+      "microbatch_size": 1,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 16,
+      "effective_batch_size": 16
+    },
+    "swishnet_recording_logmel": {
+      "model": "swishnet_recording_logmel",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 1,
+      "unfreeze_layers": 1,
+      "lrs": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "max_chunks": 0,
+      "frontend": "recording_logmel",
+      "revision": "208e3a6683f473fedabfd3ce41a65758977fca7f",
+      "input_unit": "recording",
+      "microbatch_size": 1,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "gradient_accumulation": 16,
+      "effective_batch_size": 16
+    }
+  },
+  "final_block": {
+    "wav2vec2_base": {
+      "model": "wav2vec2_base",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        3e-06,
+        1e-05,
+        3e-05,
+        0.0001
+      ],
+      "max_chunks": 0,
+      "frozen_prefix_cache": true,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "frontend": "wave",
+      "gradient_accumulation": 1
+    },
+    "xlsr53": {
+      "model": "xlsr53",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 16,
+      "unfreeze_layers": 1,
+      "lrs": [
+        3e-06,
+        1e-05,
+        3e-05,
+        0.0001
+      ],
+      "max_chunks": 0,
+      "frozen_prefix_cache": true,
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "frontend": "wave"
+    }
+  },
+  "full_encoder": {
+    "wav2vec2_base": {
+      "model": "wav2vec2_base",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 8,
+      "unfreeze_layers": "all",
+      "lrs": [
+        3e-06,
+        1e-05,
+        3e-05,
+        0.0001
+      ],
+      "max_chunks": 0,
+      "full_finetune": true,
+      "gradient_accumulation": 2,
+      "gradient_checkpointing": false,
+      "layerdrop": 0.0,
+      "revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "frontend": "wave"
+    },
+    "xlsr53": {
+      "model": "xlsr53",
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 2,
+      "unfreeze_layers": "all",
+      "lrs": [
+        3e-06,
+        1e-05,
+        3e-05,
+        0.0001
+      ],
+      "max_chunks": 0,
+      "full_finetune": true,
+      "gradient_accumulation": 8,
+      "gradient_checkpointing": false,
+      "layerdrop": 0.0,
+      "revision": "c3f9d884181a224a6ac87bf8885c84d1cff3384f",
+      "selection": [
+        "balanced_accuracy",
+        "auroc"
+      ],
+      "selection_level": "recording",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "frontend": "wave"
+    }
+  }
+}

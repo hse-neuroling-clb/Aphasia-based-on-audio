@@ -1,0 +1,5 @@
+Configuration,Microbatch size,Accumulation steps,Effective batch size
+Chunk-based scratch and final-block,16,1,16
+Wav2Vec Base (full),8,2,16
+XLSR-53 (full),2,8,16
+Whole-recording CNNs,1,16,16

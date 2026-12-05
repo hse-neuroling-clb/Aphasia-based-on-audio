@@ -1,0 +1,5 @@
+cohort,participants_0,participants_1,recordings_0,recordings_1,participants,recordings,configurations
+october_healthy_controls,20,0,20,0,20,20,19
+stroke_interview,0,10,0,10,10,10,16
+october_healthy_plus_stroke,20,10,20,10,30,30,16
+dysarthria_only,26,0,29,0,26,29,19

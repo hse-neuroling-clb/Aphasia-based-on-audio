@@ -1,0 +1,109 @@
+cohort,regime,configuration,model,level,participants_0,participants_1,recordings_0,recordings_1,participants,recordings,metric,mean_of_15_runs,sample_sd_of_15_runs,ci_lower,ci_upper,degenerate_ci,n_runs,bootstrap_draws,bootstrap_seed
+october_healthy_controls,classical,prosody,Prosody,recording,20,0,20,0,20,20,specificity,0.7833333333333333,0.08591246929842247,0.6399999999999999,0.9099999999999999,False,15,20000,42
+october_healthy_controls,classical,prosody,Prosody,participant,20,0,20,0,20,20,specificity,0.7833333333333333,0.08591246929842247,0.6399999999999999,0.9099999999999999,False,15,20000,42
+october_healthy_controls,classical,all,All features,recording,20,0,20,0,20,20,specificity,0.5366666666666666,0.12459458063579461,0.36666666666666664,0.7,False,15,20000,42
+october_healthy_controls,classical,all,All features,participant,20,0,20,0,20,20,specificity,0.5366666666666666,0.12459458063579461,0.36666666666666664,0.7,False,15,20000,42
+october_healthy_controls,classical,mfcc,MFCC,recording,20,0,20,0,20,20,specificity,0.36000000000000004,0.10385429353529052,0.2166666666666667,0.51,False,15,20000,42
+october_healthy_controls,classical,mfcc,MFCC,participant,20,0,20,0,20,20,specificity,0.36000000000000004,0.10385429353529052,0.2166666666666667,0.51,False,15,20000,42
+october_healthy_controls,classical,spectral,Spectral,recording,20,0,20,0,20,20,specificity,0.15333333333333335,0.10600988273786194,0.07333333333333333,0.2533333333333333,False,15,20000,42
+october_healthy_controls,classical,spectral,Spectral,participant,20,0,20,0,20,20,specificity,0.15333333333333335,0.10600988273786194,0.07333333333333333,0.2533333333333333,False,15,20000,42
+october_healthy_controls,classical,simple,Simple,recording,20,0,20,0,20,20,specificity,0.4233333333333334,0.126585186826143,0.2966666666666667,0.5567499999999929,False,15,20000,42
+october_healthy_controls,classical,simple,Simple,participant,20,0,20,0,20,20,specificity,0.4233333333333334,0.126585186826143,0.2966666666666667,0.5567499999999929,False,15,20000,42
+october_healthy_controls,classical,chroma,Chroma,recording,20,0,20,0,20,20,specificity,0.2433333333333333,0.07286647932708021,0.11999999999999998,0.3866666666666667,False,15,20000,42
+october_healthy_controls,classical,chroma,Chroma,participant,20,0,20,0,20,20,specificity,0.2433333333333333,0.07286647932708021,0.11999999999999998,0.3866666666666667,False,15,20000,42
+october_healthy_controls,full_encoder,wav2vec2_base,"Wav2vec Base, full",recording,20,0,20,0,20,20,specificity,0.7666666666666669,0.22808728487973526,0.66,0.8633333333333333,False,15,20000,42
+october_healthy_controls,full_encoder,wav2vec2_base,"Wav2vec Base, full",participant,20,0,20,0,20,20,specificity,0.7666666666666669,0.22808728487973526,0.66,0.8633333333333333,False,15,20000,42
+october_healthy_controls,full_encoder,xlsr53,"XLSR-53, full",recording,20,0,20,0,20,20,specificity,0.7633333333333333,0.2215744527133895,0.6699999999999998,0.85,False,15,20000,42
+october_healthy_controls,full_encoder,xlsr53,"XLSR-53, full",participant,20,0,20,0,20,20,specificity,0.7633333333333333,0.2215744527133895,0.6699999999999998,0.85,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,cnn_logmel,"CNN, log-mel",recording,20,0,20,0,20,20,specificity,0.63,0.16344505411386945,0.4733333333333333,0.78,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,cnn_logmel,"CNN, log-mel",participant,20,0,20,0,20,20,specificity,0.63,0.16344505411386945,0.4733333333333333,0.78,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",recording,20,0,20,0,20,20,specificity,0.6833333333333335,0.23119770966075975,0.5666666666666668,0.7966666666666669,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",participant,20,0,20,0,20,20,specificity,0.6833333333333335,0.23119770966075975,0.5666666666666668,0.7966666666666669,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",recording,20,0,20,0,20,20,specificity,0.8933333333333333,0.04169046939163958,0.7766666666666667,0.98,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",participant,20,0,20,0,20,20,specificity,0.8933333333333333,0.04169046939163958,0.7766666666666667,0.98,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",recording,20,0,20,0,20,20,specificity,0.8566666666666667,0.12081075322684688,0.7866666666666667,0.9166666666666666,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",participant,20,0,20,0,20,20,specificity,0.8566666666666667,0.12081075322684688,0.7866666666666667,0.9166666666666666,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",recording,20,0,20,0,20,20,specificity,0.8166666666666667,0.1531417021989143,0.7133333333333334,0.9033333333333332,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",participant,20,0,20,0,20,20,specificity,0.8166666666666667,0.1531417021989143,0.7133333333333334,0.9033333333333332,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",recording,20,0,20,0,20,20,specificity,0.7633333333333334,0.24088131833707968,0.68,0.8400000000000001,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",participant,20,0,20,0,20,20,specificity,0.7633333333333334,0.24088131833707968,0.68,0.8400000000000001,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,xlsr53,"XLSR-53, final block",recording,20,0,20,0,20,20,specificity,0.6566666666666666,0.13610220249433702,0.48999999999999994,0.8166666666666667,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,xlsr53,"XLSR-53, final block",participant,20,0,20,0,20,20,specificity,0.6566666666666666,0.13610220249433702,0.48999999999999994,0.8166666666666667,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,swishnet,"SwishNet, MFCC",recording,20,0,20,0,20,20,specificity,0.69,0.2277216345829769,0.6,0.7766666666666668,False,15,20000,42
+october_healthy_controls,final_block_and_scratch,swishnet,"SwishNet, MFCC",participant,20,0,20,0,20,20,specificity,0.69,0.2277216345829769,0.6,0.7766666666666668,False,15,20000,42
+october_healthy_controls,whole_recording,cnn_recording_logmel,"CNN, whole recording (log-mel)",recording,20,0,20,0,20,20,specificity,0.6466666666666667,0.20219038647015933,0.5266666666666666,0.7633333333333334,False,15,20000,42
+october_healthy_controls,whole_recording,cnn_recording_logmel,"CNN, whole recording (log-mel)",participant,20,0,20,0,20,20,specificity,0.6466666666666667,0.20219038647015933,0.5266666666666666,0.7633333333333334,False,15,20000,42
+october_healthy_controls,whole_recording,swishnet_recording_logmel,"SwishNet, whole recording (log-mel)",recording,20,0,20,0,20,20,specificity,0.6199999999999998,0.3673262465827502,0.5666666666666667,0.6766666666666665,False,15,20000,42
+october_healthy_controls,whole_recording,swishnet_recording_logmel,"SwishNet, whole recording (log-mel)",participant,20,0,20,0,20,20,specificity,0.6199999999999998,0.3673262465827502,0.5666666666666667,0.6766666666666665,False,15,20000,42
+october_healthy_controls,whole_recording,mobilenet_large_recording_logmel,"MobileNetV3-Large, whole recording (log-mel)",recording,20,0,20,0,20,20,specificity,0.6933333333333332,0.33851918423515986,0.67,0.7166666666666667,False,15,20000,42
+october_healthy_controls,whole_recording,mobilenet_large_recording_logmel,"MobileNetV3-Large, whole recording (log-mel)",participant,20,0,20,0,20,20,specificity,0.6933333333333332,0.33851918423515986,0.67,0.7166666666666667,False,15,20000,42
+stroke_interview,classical,prosody,Prosody,recording,0,10,0,10,10,10,sensitivity,0.9866666666666667,0.03518657752744983,0.9599999999999999,1.0,False,15,20000,42
+stroke_interview,classical,prosody,Prosody,participant,0,10,0,10,10,10,sensitivity,0.9866666666666667,0.03518657752744983,0.9599999999999999,1.0,False,15,20000,42
+stroke_interview,classical,all,All features,recording,0,10,0,10,10,10,sensitivity,0.9866666666666667,0.03518657752744983,0.9666666666666667,1.0,False,15,20000,42
+stroke_interview,classical,all,All features,participant,0,10,0,10,10,10,sensitivity,0.9866666666666667,0.03518657752744983,0.9666666666666667,1.0,False,15,20000,42
+stroke_interview,classical,mfcc,MFCC,recording,0,10,0,10,10,10,sensitivity,0.98,0.05606119105813879,0.9599999999999999,1.0,False,15,20000,42
+stroke_interview,classical,mfcc,MFCC,participant,0,10,0,10,10,10,sensitivity,0.98,0.05606119105813879,0.9599999999999999,1.0,False,15,20000,42
+stroke_interview,classical,spectral,Spectral,recording,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,classical,spectral,Spectral,participant,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,classical,simple,Simple,recording,0,10,0,10,10,10,sensitivity,0.98,0.04140393356054125,0.94,1.0,False,15,20000,42
+stroke_interview,classical,simple,Simple,participant,0,10,0,10,10,10,sensitivity,0.98,0.04140393356054125,0.94,1.0,False,15,20000,42
+stroke_interview,classical,chroma,Chroma,recording,0,10,0,10,10,10,sensitivity,0.9800000000000001,0.04140393356054125,0.9533333333333333,1.0,False,15,20000,42
+stroke_interview,classical,chroma,Chroma,participant,0,10,0,10,10,10,sensitivity,0.9800000000000001,0.04140393356054125,0.9533333333333333,1.0,False,15,20000,42
+stroke_interview,full_encoder,wav2vec2_base,"Wav2vec Base, full",recording,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,full_encoder,wav2vec2_base,"Wav2vec Base, full",participant,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,full_encoder,xlsr53,"XLSR-53, full",recording,0,10,0,10,10,10,sensitivity,0.9400000000000001,0.10555973258234956,0.8866666666666667,0.9866666666666667,False,15,20000,42
+stroke_interview,full_encoder,xlsr53,"XLSR-53, full",participant,0,10,0,10,10,10,sensitivity,0.9400000000000001,0.10555973258234956,0.8866666666666667,0.9866666666666667,False,15,20000,42
+stroke_interview,final_block_and_scratch,cnn_logmel,"CNN, log-mel",recording,0,10,0,10,10,10,sensitivity,0.8333333333333334,0.25819888974716115,0.7200000000000001,0.9068333333333188,False,15,20000,42
+stroke_interview,final_block_and_scratch,cnn_logmel,"CNN, log-mel",participant,0,10,0,10,10,10,sensitivity,0.8333333333333334,0.25819888974716115,0.7200000000000001,0.9068333333333188,False,15,20000,42
+stroke_interview,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",recording,0,10,0,10,10,10,sensitivity,0.76,0.3157756889221932,0.6733333333333333,0.84,False,15,20000,42
+stroke_interview,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",participant,0,10,0,10,10,10,sensitivity,0.76,0.3157756889221932,0.6733333333333333,0.84,False,15,20000,42
+stroke_interview,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",recording,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",participant,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",recording,0,10,0,10,10,10,sensitivity,0.7066666666666667,0.24630604269214887,0.58,0.8133333333333334,False,15,20000,42
+stroke_interview,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",participant,0,10,0,10,10,10,sensitivity,0.7066666666666667,0.24630604269214887,0.58,0.8133333333333334,False,15,20000,42
+stroke_interview,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",recording,0,10,0,10,10,10,sensitivity,0.9066666666666668,0.08837151016885365,0.82,0.9866666666666667,False,15,20000,42
+stroke_interview,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",participant,0,10,0,10,10,10,sensitivity,0.9066666666666668,0.08837151016885365,0.82,0.9866666666666667,False,15,20000,42
+stroke_interview,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",recording,0,10,0,10,10,10,sensitivity,0.6,0.3585685828003181,0.49333333333333335,0.7133333333333333,False,15,20000,42
+stroke_interview,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",participant,0,10,0,10,10,10,sensitivity,0.6,0.3585685828003181,0.49333333333333335,0.7133333333333333,False,15,20000,42
+stroke_interview,final_block_and_scratch,xlsr53,"XLSR-53, final block",recording,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,final_block_and_scratch,xlsr53,"XLSR-53, final block",participant,0,10,0,10,10,10,sensitivity,1.0,0.0,1.0,1.0,True,15,20000,42
+stroke_interview,final_block_and_scratch,swishnet,"SwishNet, MFCC",recording,0,10,0,10,10,10,sensitivity,0.7,0.2563479777846623,0.5666666666666667,0.8333333333333334,False,15,20000,42
+stroke_interview,final_block_and_scratch,swishnet,"SwishNet, MFCC",participant,0,10,0,10,10,10,sensitivity,0.7,0.2563479777846623,0.5666666666666667,0.8333333333333334,False,15,20000,42
+dysarthria_only,classical,prosody,Prosody,recording,26,0,29,0,26,29,specificity,0.16551724137931034,0.05245785029349413,0.06923076923076922,0.25833333333333336,False,15,20000,42
+dysarthria_only,classical,prosody,Prosody,participant,26,0,29,0,26,29,specificity,0.13076923076923078,0.052009492598677945,0.04871794871794872,0.23076923076923075,False,15,20000,42
+dysarthria_only,classical,all,All features,recording,26,0,29,0,26,29,specificity,0.05057471264367815,0.04093909239342508,0.015384615384615385,0.08541666666666667,False,15,20000,42
+dysarthria_only,classical,all,All features,participant,26,0,29,0,26,29,specificity,0.03333333333333333,0.03809347699507788,0.010256410256410256,0.06153846153846154,False,15,20000,42
+dysarthria_only,classical,mfcc,MFCC,recording,26,0,29,0,26,29,specificity,0.14022988505747128,0.06313623561614669,0.04102564102564102,0.2380952380952381,False,15,20000,42
+dysarthria_only,classical,mfcc,MFCC,participant,26,0,29,0,26,29,specificity,0.1,0.06303134241626368,0.035897435897435895,0.1769230769230769,False,15,20000,42
+dysarthria_only,classical,spectral,Spectral,recording,26,0,29,0,26,29,specificity,0.12873563218390804,0.051256782962565965,0.010256410256410256,0.28380952380952373,False,15,20000,42
+dysarthria_only,classical,spectral,Spectral,participant,26,0,29,0,26,29,specificity,0.06923076923076923,0.04642775862478595,0.010256410256410256,0.15641025641025644,False,15,20000,42
+dysarthria_only,classical,simple,Simple,recording,26,0,29,0,26,29,specificity,0.24597701149425283,0.03415277247834568,0.12307692307692306,0.3632183908045977,False,15,20000,42
+dysarthria_only,classical,simple,Simple,participant,26,0,29,0,26,29,specificity,0.22820512820512825,0.030723409104537688,0.11282051282051282,0.3589743589743589,False,15,20000,42
+dysarthria_only,classical,chroma,Chroma,recording,26,0,29,0,26,29,specificity,0.22298850574712642,0.05809188709389539,0.08205128205128205,0.36190476190476184,False,15,20000,42
+dysarthria_only,classical,chroma,Chroma,participant,26,0,29,0,26,29,specificity,0.18461538461538465,0.048650425541051985,0.07948717948717948,0.30769230769230776,False,15,20000,42
+dysarthria_only,full_encoder,wav2vec2_base,"Wav2vec Base, full",recording,26,0,29,0,26,29,specificity,0.12643678160919541,0.10151449271641204,0.05977011494252872,0.21282051282051287,False,15,20000,42
+dysarthria_only,full_encoder,wav2vec2_base,"Wav2vec Base, full",participant,26,0,29,0,26,29,specificity,0.13589743589743594,0.11058389052742475,0.061538461538461535,0.2230769230769231,False,15,20000,42
+dysarthria_only,full_encoder,xlsr53,"XLSR-53, full",recording,26,0,29,0,26,29,specificity,0.2114942528735632,0.17527995354364706,0.1310344827586207,0.30769230769230765,False,15,20000,42
+dysarthria_only,full_encoder,xlsr53,"XLSR-53, full",participant,26,0,29,0,26,29,specificity,0.21794871794871792,0.18879577149965787,0.1282051282051282,0.31794871794871793,False,15,20000,42
+dysarthria_only,final_block_and_scratch,cnn_logmel,"CNN, log-mel",recording,26,0,29,0,26,29,specificity,0.05977011494252873,0.08187818478685016,0.02564102564102564,0.09885057471264368,False,15,20000,42
+dysarthria_only,final_block_and_scratch,cnn_logmel,"CNN, log-mel",participant,26,0,29,0,26,29,specificity,0.05128205128205128,0.07506923638065639,0.01794871794871795,0.09487179487179488,False,15,20000,42
+dysarthria_only,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",recording,26,0,29,0,26,29,specificity,0.12183908045977011,0.1552362576196242,0.06896551724137931,0.18717948717948715,False,15,20000,42
+dysarthria_only,final_block_and_scratch,cnn_mfcc,"CNN, MFCC",participant,26,0,29,0,26,29,specificity,0.12307692307692307,0.1498096848461771,0.0641025641025641,0.19230769230769235,False,15,20000,42
+dysarthria_only,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",recording,26,0,29,0,26,29,specificity,0.03908045977011494,0.03415277247834569,0.009195402298850575,0.08205128205128205,False,15,20000,42
+dysarthria_only,final_block_and_scratch,wav2vec2_base,"Wav2vec Base, final block",participant,26,0,29,0,26,29,specificity,0.041025641025641026,0.03972290611494787,0.007692307692307693,0.08717948717948718,False,15,20000,42
+dysarthria_only,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",recording,26,0,29,0,26,29,specificity,0.18620689655172415,0.14324730142798694,0.12291666666666666,0.2667187499999955,False,15,20000,42
+dysarthria_only,final_block_and_scratch,mobilenet_large_logmel,"MobileNetV3-Large, log-mel",participant,26,0,29,0,26,29,specificity,0.19230769230769232,0.14681746391085043,0.12051282051282053,0.27435897435897433,False,15,20000,42
+dysarthria_only,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",recording,26,0,29,0,26,29,specificity,0.18390804597701152,0.07217491289272877,0.09743589743589745,0.26666666666666666,False,15,20000,42
+dysarthria_only,final_block_and_scratch,mobilenet_large_mfcc,"MobileNetV3-Large, MFCC",participant,26,0,29,0,26,29,specificity,0.16153846153846152,0.08119979429411502,0.0846153846153846,0.24871794871794878,False,15,20000,42
+dysarthria_only,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",recording,26,0,29,0,26,29,specificity,0.1149425287356322,0.08710533471182164,0.045977011494252866,0.18958333333333333,False,15,20000,42
+dysarthria_only,final_block_and_scratch,swishnet_logmel,"SwishNet, log-mel",participant,26,0,29,0,26,29,specificity,0.10256410256410259,0.07646383056830808,0.03846153846153846,0.1846153846153846,False,15,20000,42
+dysarthria_only,final_block_and_scratch,xlsr53,"XLSR-53, final block",recording,26,0,29,0,26,29,specificity,0.04367816091954023,0.04216549264037294,0.012820512820512822,0.08382967032966857,False,15,20000,42
+dysarthria_only,final_block_and_scratch,xlsr53,"XLSR-53, final block",participant,26,0,29,0,26,29,specificity,0.04358974358974359,0.045662833823435674,0.010256410256410256,0.08717948717948716,False,15,20000,42
+dysarthria_only,final_block_and_scratch,swishnet,"SwishNet, MFCC",recording,26,0,29,0,26,29,specificity,0.06666666666666667,0.05447007813192572,0.025287356321839084,0.13076923076923075,False,15,20000,42
+dysarthria_only,final_block_and_scratch,swishnet,"SwishNet, MFCC",participant,26,0,29,0,26,29,specificity,0.06410256410256411,0.057539480118699665,0.020512820512820513,0.13333333333333333,False,15,20000,42
+dysarthria_only,whole_recording,cnn_recording_logmel,"CNN, whole recording (log-mel)",recording,26,0,29,0,26,29,specificity,0.3448275862068966,0.22233072111126617,0.25416666666666665,0.4512820512820513,False,15,20000,42
+dysarthria_only,whole_recording,cnn_recording_logmel,"CNN, whole recording (log-mel)",participant,26,0,29,0,26,29,specificity,0.35641025641025637,0.23052490118164456,0.2564102564102564,0.46153846153846156,False,15,20000,42
+dysarthria_only,whole_recording,swishnet_recording_logmel,"SwishNet, whole recording (log-mel)",recording,26,0,29,0,26,29,specificity,0.1632183908045977,0.16916478983434693,0.11875,0.20919540229885053,False,15,20000,42
+dysarthria_only,whole_recording,swishnet_recording_logmel,"SwishNet, whole recording (log-mel)",participant,26,0,29,0,26,29,specificity,0.15897435897435896,0.18380469132586177,0.11025641025641025,0.21025641025641026,False,15,20000,42
+dysarthria_only,whole_recording,mobilenet_large_recording_logmel,"MobileNetV3-Large, whole recording (log-mel)",recording,26,0,29,0,26,29,specificity,0.5402298850574712,0.3191596178601108,0.49230769230769234,0.5846153846153846,False,15,20000,42
+dysarthria_only,whole_recording,mobilenet_large_recording_logmel,"MobileNetV3-Large, whole recording (log-mel)",participant,26,0,29,0,26,29,specificity,0.5435897435897435,0.33113532853570904,0.4923076923076923,0.5923076923076923,False,15,20000,42

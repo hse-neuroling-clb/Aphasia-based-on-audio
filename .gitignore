@@ -1,0 +1,26 @@
+# Study inputs and generated results
+/data/
+/features/
+/OLD/
+/ALL/
+/AphasiaVoice-*/
+/report/
+/outputs/
+/runs/
+/.tmp/
+
+# Local environments, caches, credentials, and binary data
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.wav
+*.flac
+*.mp3
+*.xlsx
+*.zip
+*.joblib
+*.pt
+*.bin
+*.safetensors

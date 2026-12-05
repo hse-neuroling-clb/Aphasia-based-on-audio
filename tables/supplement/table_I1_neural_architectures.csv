@@ -1,0 +1,8 @@
+Architecture / tuning,Input shape,Total parameters,Trainable parameters
+Custom CNN,1 × 128 × 313,"1,701,826","1,701,826"
+SwishNet,128 × 313,"24,706","24,706"
+MobileNetV3-Large,3 × 128 × 313,"3,218,482","3,218,482"
+Wav2Vec Base (full),"160,000","94,569,090","94,569,090"
+Wav2Vec Base (final),499 × 768 (tail),"94,569,090","7,285,250"
+XLSR-53 (full),"160,000","315,701,634","315,701,634"
+XLSR-53 (final),"499 × 1,024 (tail)","315,701,634","12,859,138"
